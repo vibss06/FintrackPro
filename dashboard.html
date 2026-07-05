@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dashboard.css">
+</head>
+<body>
+    <div class="sideBar">
+        <div class="title">
+            <img class="logo" src="./download-removebg-preview (1).png" alt="">
+            <div class="Cname">
+                <h1>FinTrack Pro</h1>
+                <p>Enterprise Finance</p>
+            </div>
+        </div>
+        <div class="options">
+            <button class="dashboard">Dashboard</button>
+            <button class="settings">Settings</button>
+        </div>
+       <button class="addTrans"> + Add transaction</button>
+    </div>
+    <div class="main">
+        <nav>
+            <span style="height: 20px; background-color: rgba(0, 0, 0, 0.582); width: 1.5px;"></span>
+            <div class="username" style="font-size: 20px;" id="username">Ayush</div>
+            <button class =" logout">Logout</button>
+        </nav>
+        <div class="hero">
+            <div class="header">
+                <h1>Finance Overview</h1>
+            <p>Real-time tracking application</p>
+            </div>
+
+            <div class="boxes">
+                <div class="balance">
+                    <img src="" alt=""> <p>Current Balance</p> <h1 id="balance">$000.0</h1>
+                </div>
+                <div class="income">
+                    <img src="" alt=""> <p>Total Income</p> <h1 style="color: green;" id="income">$000.0</h1>
+                </div>
+                <div class="expense">
+                    <img src="" alt=""> <p>total Expense</p> <h1 style="color: crimson;" id="expense">$000.0</h1>
+                </div>
+                <div class="transaction">
+                    <img src="" alt=""> <p>Total Transactions</p> <h1 id="transactions">$000.0</h1>
+                </div>
+            </div>
+            <div class="dashboardBottom">
+    <div class="leftSection">
+        <div class="chartBox">
+            <h2>Cash Flow Analysis</h2>
+            <canvas id="financeChart"></canvas>
+
+        </div>
+        <div class="filterBox">
+            <h2>Transactions History</h2>
+            <div class="filterTop">
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Search Transaction">
+                <select id="filter">
+                    <option value="All">All</option>
+                    <option value="Income">Income</option>
+                    <option value="Expense">Expense</option>
+                </select>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Description</th>
+                        <th>Category</th>
+                        <th>Amount</th>
+                        <th>Type</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tableBody">
+                </tbody>
+
+            </table>
+
+        </div>
+    </div>
+    <div class="rightSection">
+        <div class="resetCard">
+            <h2>Preferences</h2>
+            <hr>
+            <button id="resetBtn">
+
+                Reset All Data
+
+            </button>
+        </div>
+    </div>
+</div>
+        </div>
+    </div>
+
+
+
+    <div class="addtransaction">
+    <div class="transactionLayout">
+        <h1 id="head">Add Transaction   <span style="font-size: 25px; color: red; cursor: pointer;" id="closeModal">X</span></h1>
+        <form id="transForm">
+        <label for="type">Type</label>
+<select id="type">
+    <option value="">Select Type</option>
+    <option value="Income">Income</option>
+    <option value="Expense">Expense</option>
+</select>
+
+    <p>Description</p>
+    <input type="text" id="description" placeholder="e.g. Amazon, Salary, Coffee">
+    <div class="am-date">
+        <div class="amnt">
+            <p>Amount</p>
+    <input type="number" placeholder="Amount" id="amount">
+        </div>
+    <div class="date">
+        <p>Date</p>
+    <input type="date" name="" id="date">
+    </div>
+    </div>
+    <p>Category</p>
+    <select id="category">
+    <option value="">Select Category</option>
+    <option value="Food">Income</option>
+    <option value="Shopping">Shopping</option>
+    <option value="Travel">Travelling</option>
+</select>
+<button type="submit" class="saveTrans">Save transaction</button>
+</form>
+    </div>
+</div>
+   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    background-color:whitesmoke;
+    align-items: center;
+    justify-content: center;
+}
+
+main{
+    height: 400px;
+    width: 400px;
+    background-color:white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-radius: 20px;
+    /* transition: box-shadow 0.5s ease; */
+     box-shadow: 5px 5px 10px 10px rgb(198, 184, 184);
+}
+/* main:hover{
+    box-shadow: 5px 5px 10px 10px rgb(198, 184, 184);
+    transition-delay: 0.5;
+} */
+
+.form{
+    height: 60%;
+    margin-top: 15px;
+    width:100% ;
+}
+form{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    /* align-items: ; */
+    justify-content: space-between;
+
+    
+}
+input{
+    height: 40px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 5px;
+    border: 1px solid black;
+
+}
+
+.loginBtn{
+    margin-top: 10px;
+    height: 35px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 5px;
+    color: white;
+    border: none;
+    background-color: blue;
+}
+
+#register, #login{
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#register:hover,
+#login:hover {
+    text-decoration: underline;
+}
+
+.registerBtn{
+    margin-top: 10px;
+    height: 35px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 5px;
+    color: white;
+    border: none;
+    background-color: blue;
+}
