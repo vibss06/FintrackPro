@@ -21,6 +21,18 @@ const filter = document.querySelector("#filter");
 const resetBtn = document.querySelector("#resetBtn");
 const ctx=document.getElementById("financeChart");
 
+const logoutBtn = document.querySelector('.logout');
+
+
+logoutBtn.addEventListener('click', () => {
+
+    let ans = confirm("Do you want to logout?");
+
+    if(ans){
+        window.location.href = "index.html";
+    }
+
+});
 
 let financeChart;
 

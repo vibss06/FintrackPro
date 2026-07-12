@@ -38,7 +38,5 @@ loginBtn.addEventListener('click', (e) => {
 
     alert('Registered Successfully')
 
-    userName.value = ""
-    password.value = ""
-    confirmPass.value = ""
+    window.location.href = "index.html"
 })
