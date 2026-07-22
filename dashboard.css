@@ -7,6 +7,7 @@ body,html{
     height: 100%;
     width: 100%;
     display: flex;
+    overflow: hidden;
 }
 p{
     color: rgb(98, 96, 96);
@@ -72,20 +73,21 @@ p{
 
 
 .main{
-    height: 110%;
+    min-height: 100vh;
     width: 83%;
     display: flex;
     flex-direction: column;
 }
 nav{
     padding: 5px 10px;
-    height: 8%;
+    height: 70px;
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: flex-end;
     border-bottom: 1px solid lightslategrey;
     gap: 20px;
+    flex-shrink: 0;
 }
 .logout{
     height: 30px;
@@ -103,6 +105,8 @@ nav{
     display: flex;
     flex-direction: column;
     background-color: whitesmoke;
+    flex: 1;
+    overflow-y: auto;
     gap: 30px;
 }
 .boxes{
@@ -162,7 +166,9 @@ nav{
     gap: 10px;  
 }
 .transactionLayout{
-    height: 54%;
+    height: auto;
+    max-width: 500px;
+    min-width: 320px;
     width: 30%;
     background-color: white;
     border-radius: 15px;
@@ -320,4 +326,86 @@ tr:hover{
 
 #resetBtn:hover{
     background-color: darkred;
+}
+
+/* Mobile */
+@media (max-width: 768px){
+
+    body{
+        flex-direction: column;
+    }
+
+    .sideBar{
+        width: 100%;
+        height: auto;
+        position: static;
+        gap: 20px;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 20px;
+    }
+
+    .main{
+        width: 100%;
+        height: auto;
+    }
+
+    .addTrans{
+        position: static;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    nav{
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .hero{
+        padding: 15px;
+    }
+
+    .boxes{
+        flex-direction: column;
+        height: auto;
+        gap: 15px;
+    }
+
+    .boxes div{
+        width: 100%;
+        height: 120px;
+    }
+
+    .dashboardBottom{
+        flex-direction: column;
+    }
+
+    .leftSection,
+    .rightSection{
+        width: 100%;
+    }
+
+    .filterTop{
+        flex-direction: column;
+    }
+
+    #search,
+    #filter{
+        width: 100%;
+    }
+
+    .transactionLayout{
+        width: 95%;
+        height: auto;
+    }
+
+    .am-date{
+        flex-direction: column;
+    }
+
+    table{
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
 }
